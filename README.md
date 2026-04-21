@@ -1,3 +1,6 @@
+# react-native-inst27
+repositorio de tps de react native de la materia Desarrollo de Aplicaciones Moviles
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
